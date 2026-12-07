@@ -10,8 +10,8 @@
 
 Because `JSON-LD` is standard idiomatic JSON augmented with an `@context` mapping keys to global IRIs, software teams get **full RDF/SPARQL/SHACL graph semantics** without abandoning standard JSON tooling:
 
-1. **Deterministic Markdown $\rightarrow$ `Schema.org` `JSON-LD` ([`iunera/json-ld-markdown`](https://github.com/iunera/json-ld-markdown)):**
-   - Parses structural Markdown elements (headings, lists, FAQ blocks, code/software metadata) directly into `Schema.org`-compliant `JSON-LD` (`Article`, `FAQPage`, `SoftwareApplication`) in `< 1 ms` via `@iunera/json-ld-markdown`.
+1. **Static Markdown Metadata Formatting (`Schema.org` `JSON-LD` for SEO / RAG):**
+   - For already-authored Markdown docs with YAML frontmatter and section headers, static JavaScript/Node.js utilities (such as [`@iunera/json-ld-markdown`](https://github.com/iunera/json-ld-markdown), Fair-Code—a deterministic document/SEO metadata formatter rather than an AI symbolizer) emit `Article`, `FAQPage`, or `SoftwareApplication` `JSON-LD` envelopes.
 2. **Single-Pass Prose $\rightarrow$ `Schema.org` `JSON-LD` ([`ypipe/gliner-neuro-symbolic-extractor`](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor)):**
    - Fine-tuned `INT8 ONNX` symbolizer (`283 MB` base / `655 MB` large; [Live Space](https://huggingface.co/spaces/ypipe/gliner-neuro-symbolic-space)) that maps unstructured English sentences directly onto `Schema.org` classes (`Person`, `Organization`, `Product`, `SoftwareApplication`, `Place`, `Event`, `MonetaryAmount`, `Drug`, `MedicalCondition`) and directional properties (`founder`, `worksFor`, `location`, `manufacturer`, `price`, `author`, `memberOf`, `contraindication`) in **`22.0 ms/doc`** on CPU (`0%` substring mutation).
 3. **Closed-World Validation (`SHACL` / `JSON Schema`):**
