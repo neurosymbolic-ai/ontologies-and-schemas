@@ -77,3 +77,14 @@ python3 examples/validate_jsonld_shacl_and_prov_demo.py
 4. **[`frameworks-and-architectures`](https://github.com/neurosymbolic-ai/frameworks-and-architectures)** — `Scallop`, `DeepProbLog`, `LTNtorch`, `Synalinks`, `AlphaGeometry2`, `LLM-Modulo` & `LangChain` contrast.
 5. **[`reasoning-datasets-and-benchmarks`](https://github.com/neurosymbolic-ai/reasoning-datasets-and-benchmarks)** — `28` evaluation suites (`ARC-AGI`, `BFCL V4`, `FOLIO`, `AGM-Bench`, `GSM-Symbolic`, `PlanBench`).
 6. **[`mcp-and-agent-security`](https://github.com/neurosymbolic-ai/mcp-and-agent-security)** — MCP poisoning scanners, microVM/Wasm sandboxes, safe `Text-to-SQL` & symbolic pre-execution airlocks.
+
+---
+
+## Selected Standards & Literature on Formal Ontologies & Schema Validation
+
+- **[W3C Shapes Constraint Language (SHACL) Recommendation](https://www.w3.org/TR/shacl/)** — Closed-world graph constraint validation over RDF and JSON-LD instance data.
+- **[W3C OWL 2 Web Ontology Language Document Overview](https://www.w3.org/TR/owl2-overview/)** — Description-logic foundations (`SROIQ(D)`) for open-world taxonomic subsumption and consistency checking.
+- **[ISO/IEC 21838-2 — Basic Formal Ontology (BFO 2020)](https://basic-formal-ontology.org/)** — Top-level realist ontology anchoring industrial (`IOF`), biomedical (`OBO`), and defense domain models.
+- **[Automated Ontology Induction & Neuro-Symbolic Semantic Layers](https://www.iunera.com/kraken/neuro-symbolic-ai/nvidia-auto-ontology-and-ypipe-neuro-symbolic-ai/)** — Comparing LLM-assisted TBox induction (`auto-ontology`) with deterministic runtime ABox constraint enforcement.
+- **[Foundations of Symbolic AI: Taxonomies, Knowledge Graphs & Formal Semantics](https://www.iunera.com/kraken/neuro-symbolic-ai/what-is-symbolic-ai/)** — Primer on TBox/ABox separation, Horn rules, and decidable schema verification in enterprise systems.
+- **[Ontology-Grounded Neuro-Symbolic Workflow Platform (YPipe)](https://ypipe.com/)** — Enforcing typed domain schemas, hierarchical registries, and symbolic pre/post-conditions on local AI agents.
