@@ -1,0 +1,17 @@
+name: "🧭 Propose an Industry Ontology, Vocabulary, or SHACL Shape"
+description: "Suggest a standardized domain ontology, JSON-LD schema, or validation tool."
+title: "[Ontology]: "
+labels: ["ontology", "schema", "enhancement"]
+body:
+  - type: input
+    id: ontology_name
+    attributes:
+      label: Ontology / Standard Name & Official URL
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Target Industry, Formalism (OWL / SHACL / JSON-LD / LinkML) & License
+    validations:
+      required: true

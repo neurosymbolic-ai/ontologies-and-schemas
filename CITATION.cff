@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "AI Ontologies, Knowledge Schemas & SHACL Shapes: Industry Reference Catalog & Deterministic Validation Blueprints"
+message: "If you reference this taxonomy, comparison dataset, or executable reference suite in research or engineering documentation, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "Neuro-Symbolic AI Open Collective"
+repository-code: "https://github.com/neurosymbolic-ai/ontologies-and-schemas"
+url: "https://neurosymbolic-ai.github.io/ontologies-and-schemas/"
+license: CC-BY-4.0
+version: "2026.12"
+date-released: "2026-12-07"
+keywords:
+  - "ontology"
+  - "ontologies"
+  - "Schema.org"
+  - "JSON-LD"
+  - "SHACL"
+  - "OWL"
+  - "SNOMED CT"
+  - "FIBO"
+  - "LinkML"
+  - "W3C PROV-O"
+  - "neuro-symbolic AI"
