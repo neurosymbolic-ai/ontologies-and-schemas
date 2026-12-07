@@ -1,14 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/</loc><lastmod>2026-12-07</lastmod><priority>1.0</priority></url>
-  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/snomed-ct-icd11-loinc-and-atc.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/hl7-fhir-rdf-and-obo-foundry.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/fibo-iso20022-and-xbrl.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/lkif-legalruleml-and-w3c-dpv.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/isa95-opcua-eclass-and-aas.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/brick-saref-and-ssn-iot.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/schema-org-json-ld-and-gs1.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/w3c-prov-o-and-upper-ontologies-bfo-dolce.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/shacl-linkml-and-ontology-engineering.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/auto-ontology-and-ontology-learning-frameworks.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/</loc><lastmod>2026-04-20</lastmod><priority>1.0</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/wikidata-dbpedia-yago-and-commons.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/companies-startups-and-institutions.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/snomed-ct-icd11-loinc-and-atc.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/hl7-fhir-rdf-and-obo-foundry.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/fibo-iso20022-and-xbrl.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/lkif-legalruleml-and-w3c-dpv.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/isa95-opcua-eclass-and-aas.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/brick-saref-and-ssn-iot.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/schema-org-json-ld-and-gs1.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/w3c-prov-o-and-upper-ontologies-bfo-dolce.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/shacl-linkml-and-ontology-engineering.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/ontologies-and-schemas/guides/auto-ontology-and-ontology-learning-frameworks.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
 </urlset>

@@ -1,31 +1,44 @@
 ontology_or_schema,url,domain,standard_body,formalism,license
-Schema.org (W3C JSON-LD),https://schema.org/,"Web, Commerce, Entities & RAG",Schema.org / W3C CG,RDFS / JSON-LD 1.1,CC-BY-SA-3.0 / Apache-2.0
-W3C PROV-O (Provenance Ontology),https://www.w3.org/TR/prov-o/,Audit Trails & Agent Provenance,W3C Recommendation,OWL 2 RL / JSON-LD,W3C Royalty-Free
-W3C SHACL (Shapes Constraint Language),https://www.w3.org/TR/shacl/,Closed-World Graph Validation,W3C Recommendation,RDF Constraint Shapes,W3C Royalty-Free
-LinkML (Linked Data Modeling Language),https://linkml.io/,Polyglot Schema -> OWL/SHACL/Pydantic/SQL,LinkML Open Collective,YAML Metamodel,Apache-2.0
-SNOMED CT,https://www.snomed.org/,Clinical Medicine & Findings (360k+ concepts),SNOMED International,OWL 2 EL,Member / National License
-WHO ATC / DDD,https://atcddd.fhi.no/,Pharmacology & Drug Contraindication Classes,WHO Collaborating Centre,5-Level Polyhierarchy,WHO Terms
-HL7 FHIR R5 RDF & ShEx,https://hl7.org/fhir/rdf.html,Electronic Health Record (EHR) Graphs,HL7 International,RDF / JSON-LD / ShEx,CC0-1.0
-LOINC & ICD-11,https://loinc.org/,Lab Biomarkers & Global Disease Coding,Regenstrief / WHO,Axial / URI Foundation,Open / ICD-11 License
-Gene Ontology (GO) & ChEBI,https://geneontology.org/,"Genomics, Molecular Biology & Chemistry",OBO Foundry,OWL 2 EL (under BFO),CC-BY-4.0
-FIBO (Financial Industry Business Ontology),https://github.com/edmcouncil/fibo,"Banking, Securities, Derivatives & Loans",EDM Council / OMG,OWL 2 / RDF / SHACL,MIT
-GLEIF LEI & ISO 20022,https://www.gleif.org/,Corporate Ownership (UBO) & Payments,GLEIF / ISO,RDF / JSON-LD / XML,CC0 Open Data
-XBRL (IFRS & US-GAAP Taxonomies),https://www.xbrl.org/,Audited Financial & ESG Reporting,XBRL International,xBRL-JSON / Formula Linkbase,Open Standard
-W3C DPV (Data Privacy & EU AI Act Vocabulary),https://github.com/w3c/dpv,"GDPR, EU AI Act Risk & Governance Gates",W3C DPVCG,RDFS / OWL / SKOS / SHACL,MIT
-OASIS LegalRuleML & LKIF-Core,https://github.com/RinkeHoekstra/lkif-core,"Deontic Legal Rules, Statutes & Contracts",OASIS / Estrella,Defeasible XML / OWL,Open / LGPL
-IDTA Asset Administration Shell (AAS — IEC 63278),https://github.com/admin-shell-io/aas-specs-metamodel,Industrial Digital Twins & Product Passports,IDTA / IEC,RDF / SHACL / JSON,Apache-2.0 / CC-BY-4.0
-OPC UA Companion Specs & ISA-95,https://github.com/OPCFoundation/UA-Nodeset,"Factory Automation, Robotics & ERP-MES",OPC Foundation / ISA,Typed Graph Nodesets / OWL,MIT / Dual
-Brick Schema,https://github.com/BrickSchema/Brick,"Smart Buildings, Data Centers & HVAC",Brick Consortium,OWL 2 + SHACL Rules,BSD-3-Clause
-W3C SOSA/SSN & ETSI SAREF,https://www.w3.org/TR/vocab-ssn/,"IoT Sensors, Telemetry & Smart Energy",W3C / OGC / ETSI,OWL 2 / RDF,W3C / BSD
-"QUDT (Quantities, Units, Dimensions & Types)",https://github.com/qudt/qudt-public-repo,Physical Units & Dimensional Safety,QUDT.org,OWL / SHACL / JSON-LD,CC-BY-4.0
-GS1 Web Vocabulary & W3C DCAT v3,https://www.gs1.org/voc/,Supply-Chain Traceability & Data Catalogs,GS1 / W3C,JSON-LD / RDFS,Apache-2.0 / W3C
-Basic Formal Ontology (BFO 2020 — ISO/IEC 21838-2),https://github.com/BFO-ontology/BFO-2020,Foundational Upper Ontology (Science & Defense),ISO / IEC,OWL 2 / First-Order Logic,CC-BY-4.0
-DOLCE & Wikidata Ontology,https://www.wikidata.org/,Descriptive Upper & Multilingual Commons,CNR ISTC / Wikimedia,OWL / Wikibase RDF,CC0-1.0
-NVIDIA Auto Ontology (auto-ontology),https://github.com/NVIDIA/auto-ontology,Automated DB Schema -> Graph Ontology & Read-Only MCP,NVIDIA (Agent Knowledge Foundation),Semantic Graph + SQL Profiling + MCP,Apache-2.0
-OntoLearner & LLMs4OL Suite,https://github.com/sciknoworg/OntoLearner,Automated Ontology Learning (Term Typing & Taxonomy),SciKnowOrg / TIB Hannover (ISWC),OWL / RDF / 180+ HF Datasets,MIT
-Monarch OntoGPT (SPIRES),https://github.com/monarch-initiative/ontogpt,Schema-Guided LLM Extraction & OBO Grounding,Monarch Initiative (LBNL),LinkML + OWL / RDF / JSON-LD,BSD-3-Clause
-Oxford DeepOnto (BERTMap & OntoLAMA),https://github.com/KRR-Oxford/DeepOnto,Neural-Symbolic Ontology Alignment & Subsumption,University of Oxford KRR,OWL 2 API + PyTorch Transformers,Apache-2.0
-Ontology Access Kit (OAK / oaklib),https://github.com/INCATools/ontology-access-kit,"Multi-Ontology Grounding, Traversal & SemSQL",INCATools / OBO Foundry,OWL / OBO / SemSQL / obograph,BSD-3-Clause
-Owlready2,https://owlready2.readthedocs.io/,Ontology-Oriented Python Programming & DL Reasoning,INSERM / Univ. Paris Nord,OWL 2.0 + Embedded HermiT / Pellet,LGPL-3.0
-Neo4j GraphRAG (SchemaFromTextExtractor),https://github.com/neo4j/neo4j-graphrag-python,Automated Property-Graph Schema Induction & Ingestion,Neo4j,Typed Property Graph Schema,Apache-2.0
-FalkorDB GraphRAG-SDK,https://github.com/FalkorDB/GraphRAG-SDK,Auto-Detected Ontology & OpenCypher Graph Construction,FalkorDB,Auto-Ontology JSON -> OpenCypher,MIT
+Wikidata & Wikibase Ontology,https://www.wikidata.org/,"Open Multilingual Knowledge Graph (115M+ Q-items, 12k+ P-properties)",Wikimedia Deutschland / Wikimedia Foundation (Germany),"Wikibase RDF / OWL / SPARQL (P31 instance-of, P279 subclass-of, qualifiers & ranks)",CC0-1.0
+YAGO 4.5,https://yago-knowledge.org/,Logically Clean Commons Knowledge Graph (50M+ entities),Max Planck Institute for Informatics (MPI-INF) & Télécom Paris,Schema.org Upper Taxonomy + Cleaned Wikidata Instances (OWL 2 / SHACL),CC-BY-SA-4.0
+DBpedia & DBpedia Ontology,https://www.dbpedia.org/,Cross-Wikipedia Multilingual Linked Open Data Hub,DBpedia Association / InfAI Leipzig University,OWL / RDF / SPARQL Infobox Mappings,CC-BY-SA-3.0 / GFDL
+OpenAlex & ORKG (Open Research Knowledge Graph),https://openalex.org/,"Global Scholarly Works, Institutions (ROR), Authors (ORCID) & Scientific Claims",OurResearch (USA/Canada) & TIB Hannover (Germany),JSON / RDF Scholarly Graph,CC0-1.0 / MIT
+ConceptNet 5 & Open English WordNet,https://conceptnet.io/,Multilingual Commonsense & Lexical Synset Hypernym Graphs,MIT Media Lab / Global WordNet Association,Typed Commonsense Relations & Lexical Synsets (JSON-LD / RDF),CC-BY-SA-4.0 / MIT
+QLever (Full-Wikidata & GeoSPARQL Engine),https://github.com/ad-freiburg/qlever,Sub-Second 20B+-Triple SPARQL 1.1 & Text+Graph Indexing,University of Freiburg (Chair of Algorithms & Data Structures — Hannah Bast),RDF / SPARQL 1.1 + GeoSPARQL,Apache-2.0
+Schema.org (W3C JSON-LD 1.1),https://schema.org/,"Web, Commerce, Entities & RAG Grounding (800+ types)",Schema.org / W3C Community Group,RDFS / W3C JSON-LD 1.1,CC-BY-SA-3.0 / Apache-2.0
+MLCommons Croissant,https://github.com/mlcommons/croissant,"Machine-Learning Dataset Metadata, RecordSets & Provenance","MLCommons (Google, Hugging Face, Kaggle, OpenML, ETH)",JSON-LD 1.1 extending Schema.org + W3C DCAT,Apache-2.0
+GS1 Web Vocabulary & W3C DCAT v3,https://www.gs1.org/voc/,Global GTIN/EPCIS Supply-Chain Traceability & Data Portals,GS1 / W3C,JSON-LD / RDFS / OWL,Apache-2.0 / W3C Royalty-Free
+W3C PROV-O (Provenance Ontology),https://www.w3.org/TR/prov-o/,EU AI Act Art. 12 Agent Audit Trails & Lineage,W3C Recommendation,OWL 2 RL / JSON-LD (Entity-Activity-Agent),W3C Royalty-Free
+"QUDT (Quantities, Units, Dimensions & Types)",https://github.com/qudt/qudt-public-repo,"Physical Units, Conversion Multipliers & Dimensional Safety",QUDT.org (NASA Ames roots),OWL / SHACL / JSON-LD,CC-BY-4.0
+OGC GeoSPARQL 1.1 & Overture Maps (GERS),https://opengeospatial.github.io/ogc-geosparql/,"Geospatial Topology, Coordinates & Global Place/Building IDs",Open Geospatial Consortium & Linux Foundation Overture Maps,OWL / RDFS / GeoSPARQL Geometry Literals & GERS IDs,OGC Open / CDLA-Permissive-2.0
+Basic Formal Ontology (BFO 2020 — ISO/IEC 21838-2),https://github.com/BFO-ontology/BFO-2020,Foundational Realist Upper Ontology (Continuants vs. Occurrents),ISO/IEC & NCOR / Univ. at Buffalo (Barry Smith),OWL 2 / First-Order Logic,CC-BY-4.0
+DOLCE (ISO/IEC 21838-3) & UFO / gUFO (OntoUML),https://github.com/nemo-ufes/gufo,"Cognitive, Social & Conceptual-Modeling Upper Ontologies","CNR-ISTC LOA (Italy), Univ. of Twente (NL) & NEMO UFES (Brazil)",OWL 2 DL + gUFO SHACL Shapes & OntoUML Metamodel,CC-BY-4.0 / Apache-2.0
+SNOMED CT,https://www.snomed.org/,"Clinical Medicine, Findings & Procedures (360k+ concepts)",SNOMED International (London),OWL 2 EL Polyhierarchy,Member / National Free-Use License
+WHO ATC / DDD,https://atcddd.fhi.no/,Pharmacology & Deterministic Drug-Class Contraindications,WHO Collaborating Centre (Norwegian Institute of Public Health),5-Level Anatomical-Therapeutic-Chemical Hierarchy,WHO Terms
+HL7 FHIR R5 RDF & ShEx,https://hl7.org/fhir/rdf.html,Electronic Health Record (EHR) Clinical Resource Graphs,HL7 International & W3C HCLS,RDF / JSON-LD / W3C ShEx Shapes,CC0-1.0
+"LOINC, ICD-11 & RxNorm / UMLS",https://loinc.org/,"Lab Biomarkers, Global Disease Coding & Normalized Clinical Drugs","Regenstrief Institute, WHO & US NIH / NLM",Axial / URI Foundation / CUI Cross-Walk,LOINC / ICD-11 / UMLS Terms
+"OBO Foundry (Gene Ontology, ChEBI, HPO & MONDO)",https://geneontology.org/,"Genomics, Molecular Chemistry, Phenotypes & Rare Diseases",OBO Foundry & Monarch Initiative (LBNL / EBI / Jackson Lab),OWL 2 EL (orthogonal under BFO),CC-BY-4.0
+FIBO (Financial Industry Business Ontology),https://github.com/edmcouncil/fibo,"Banking, Securities, Derivatives, Corporate Entities & Loans",EDM Council & Object Management Group (OMG),OWL 2 / RDF / SHACL / SKOS,MIT
+GLEIF LEI & ISO 20022,https://www.gleif.org/,Corporate Ultimate Beneficial Ownership (UBO) & Payment Clearing,Global LEI Foundation (Switzerland) & ISO / SWIFT,RDF / JSON-LD / ISO 20022 XML & JSON,CC0 Open Data / ISO Standard
+XBRL (IFRS & US-GAAP Taxonomies),https://www.xbrl.org/,Audited Corporate Financial Statements & CSRD/ESG Reporting,"XBRL International, IASB & FASB",xBRL-JSON + Dimensional & Formula Linkbases,Open Standard
+W3C DPV (Data Privacy & EU AI Act Vocabulary),https://github.com/w3c/dpv,"GDPR Legal Bases, Sensitive Data & EU AI Act Risk Governance",W3C Data Privacy Vocabularies CG (ADAPT Centre Ireland),RDFS / OWL / SKOS / SHACL,MIT
+"OASIS LegalRuleML, Akoma Ntoso & LKIF-Core",https://github.com/RinkeHoekstra/lkif-core,"Deontic Statutory Norms, Defeasible Exceptions & Contracts",OASIS & University of Amsterdam (Estrella),Defeasible LegalRuleML XML & OWL,OASIS Open / LGPL
+MITRE D3FEND & OASIS STIX 2.1,https://d3fend.mitre.org/,"Cybersecurity Countermeasures, Digital Artifacts, ATT&CK Techniques & CTI",MITRE Corporation & OASIS CTI TC,OWL 2 DL Knowledge Graph (D3FEND) & Typed JSON Graph (STIX 2.1),Apache-2.0 / BSD-3-Clause
+IDTA Asset Administration Shell (AAS — IEC 63278),https://github.com/admin-shell-io/aas-specs-metamodel,Industrie 4.0 Digital Twins & EU Digital Product Passports (DPP),Industrial Digital Twin Association (Germany) & IEC,RDF / SHACL / JSON / XML Submodels,Apache-2.0 / CC-BY-4.0
+Industrial Ontologies Foundry (IOF Core),https://github.com/iofoundry/ontology,"Discrete Manufacturing, Supply Chain, Maintenance & Production Planning",OAGi / NIST Industrial Ontologies Foundry,OWL 2 / First-Order Logic (anchored under BFO),MIT
+OPC UA Companion Specs & IEC 62264 (ISA-95),https://github.com/OPCFoundation/UA-Nodeset,CNC/PLC/Robotics Semantic Nodesets & ERP-to-MES Integration,OPC Foundation & ISA / MESA,Typed UA Nodeset Graph / B2MML / OWL,MIT / Dual
+ECLASS & ISO 15926,https://eclass.eu/,IRDI Industrial Product Classification & Process-Plant Engineering,ECLASS e.V. (Cologne) & POSC Caesar Association (Norway),IRDI Property Dictionaries & OWL Lifecycle Templates,ECLASS Terms / Open
+Brick Schema,https://github.com/BrickSchema/Brick,"Commercial Smart Buildings, Data-Center Cooling & HVAC Fault Rules",Brick Consortium (UC Berkeley / Colorado School of Mines),OWL 2 + W3C SHACL Shapes & Rules,BSD-3-Clause
+"W3C SOSA/SSN, ETSI SAREF & IEC CIM / Open Energy (OEO)",https://www.w3.org/TR/vocab-ssn/,"IoT Sensor Telemetry, Smart Appliances & Power-Grid Topology","W3C / OGC, ETSI & Open Energy Platform (Germany)",OWL 2 / RDF (ENTSO-E CGMES & OEO),W3C / BSD / CC0-1.0
+W3C SHACL (Shapes Constraint Language),https://www.w3.org/TR/shacl/,Closed-World RDF & JSON-LD Pre-Execution Graph Validation,W3C Recommendation,RDF Constraint Shapes & SHACL-SPARQL,W3C Royalty-Free
+LinkML (Linked Data Modeling Language),https://linkml.io/,"Single-Source YAML -> OWL, SHACL, JSON-LD, Pydantic & SQL",LinkML Open Collective (LBNL / Monarch Initiative),Polyglot YAML Metamodel,Apache-2.0
+CUE (cuelang) & JSON Schema (2020-12),https://cuelang.org/,Order-Independent Type-Value Lattice Unification & API Contracts,CUE Labs (Marcel van Lohuizen) & OpenJS / JSON Schema,Feature-Structure Lattice Logic (CUE) & JSON Schema,Apache-2.0 / AFL-2.1
+Stanford Protégé & OBO ROBOT,https://protege.stanford.edu/,Interactive OWL 2 Ontology IDE & Automated CI/CD Reasoning Pipelines,Stanford BMIR & OBO OntoDev,OWL 2 API + ELK/HermiT CI Verification,BSD-2-Clause / BSD-3-Clause
+NVIDIA Auto Ontology (auto-ontology),https://github.com/NVIDIA/auto-ontology,Automated DB Schema Profiling -> Certified Graph Layer & Read-Only MCP,NVIDIA (Agent Knowledge Foundation),SQL Profiling + Human-Certified Semantic Graph + MCP,Apache-2.0
+OntoLearner & LLMs4OL Suite,https://github.com/sciknoworg/OntoLearner,"Automated Term Typing, Taxonomy Induction & Relation Learning","SciKnowOrg / TIB Hannover (Sören Auer, Hamed Babaei Giglou)",OWL / RDF across 180+ Hugging Face Datasets,MIT
+Monarch OntoGPT (SPIRES),https://github.com/monarch-initiative/ontogpt,Recursive LinkML-Guided Prose Extraction & Canonical IRI Grounding,Monarch Initiative (Lawrence Berkeley National Lab),LinkML + OAK + OWL / JSON-LD,BSD-3-Clause
+Oxford DeepOnto (BERTMap & OntoLAMA),https://github.com/KRR-Oxford/DeepOnto,"Neuro-Symbolic Ontology Alignment, Matching & Subsumption Prediction","University of Oxford KRR Group (Yuan He, Ian Horrocks)",JVM OWL API + PyTorch Transformers,Apache-2.0
+Ontology Access Kit (OAK / oaklib),https://github.com/INCATools/ontology-access-kit,"Unified Python/CLI Grounding, Subsumption Traversal & SemSQL",INCATools / OBO Foundry (Christopher Mungall),OWL / OBO / SemSQL SQLite / obograph,BSD-3-Clause
+Owlready2,https://owlready2.readthedocs.io/,Ontology-Oriented Python Programming with Embedded DL Reasoners,INSERM / Univ. Sorbonne Paris Nord (Jean-Baptiste Lamy),Python Classes <-> OWL 2.0 + HermiT / Pellet,LGPL-3.0
+Neo4j GraphRAG & FalkorDB GraphRAG-SDK,https://github.com/neo4j/neo4j-graphrag-python,Ontology-Constrained Property-Graph Schema Induction & OpenCypher Ingestion,Neo4j (Sweden/USA) & FalkorDB (Israel),Typed Property-Graph Node/Edge Schemas,Apache-2.0 / MIT
+TypeDB (Polymorphic Type-Theory Database),https://github.com/typedb/typedb,Conceptual Entity-Relation-Attribute Schema Inheritance & Rule Inference,"TypeDB / Vaticle (London, UK — Haikal Pribadi)",PERA Polymorphic Type Theory & TypeQL,MPL-2.0
