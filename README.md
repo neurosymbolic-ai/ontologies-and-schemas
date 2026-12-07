@@ -10,7 +10,6 @@ $$\text{Raw Docs / Tables} \;\xrightarrow[\text{GLiNER INT8 / Docling / SapBERT}
 > This catalog (`43` ontologies, open knowledge graphs & schema frameworks + `20` startups, enterprise vendors & research labs) was synthesized with **Deep AI Research** against official specifications and live repositories. **[Pull Requests](https://github.com/neurosymbolic-ai/ontologies-and-schemas/pulls)** and **[Issues](https://github.com/neurosymbolic-ai/ontologies-and-schemas/issues)** for corrections, new domain vocabularies, or additional startups/institutions are warmly invited (see [`CONTRIBUTING.md`](CONTRIBUTING.md)).
 
 > **🧭 Quick Navigation:**
-> - **🌐 Interactive Filterable Catalog (GitHub Pages):** [neurosymbolic-ai.github.io/ontologies-and-schemas](https://neurosymbolic-ai.github.io/ontologies-and-schemas/)
 > - **📊 Machine-Readable CSV Datasets (`data/`):**
 >   - [`data/domain-ontologies-catalog.csv`](data/domain-ontologies-catalog.csv) — **`43` Ontologies, Open Knowledge Graphs & Auto-Ontology Frameworks**
 >   - [`data/ontology-companies-and-institutions.csv`](data/ontology-companies-and-institutions.csv) — **`20` Key Startups, Enterprise Vendors, Foundations & Academic Labs**

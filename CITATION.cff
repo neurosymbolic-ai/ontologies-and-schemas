@@ -5,7 +5,7 @@ type: dataset
 authors:
   - name: "Neuro-Symbolic AI Open Collective"
 repository-code: "https://github.com/neurosymbolic-ai/ontologies-and-schemas"
-url: "https://neurosymbolic-ai.github.io/ontologies-and-schemas/"
+url: "https://github.com/neurosymbolic-ai/ontologies-and-schemas"
 license: CC-BY-4.0
 version: "2026.12"
 date-released: "2026-12-07"
